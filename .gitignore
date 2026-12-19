@@ -1,8 +1,6 @@
 .venv/
 __pycache__/
 *.pyc
-.env
-.env.*
 !.env.example
 *.log
 runs/
@@ -15,3 +13,5 @@ build/
 dist/
 .pytest_cache/
 *.sqlite
+config.bat
+node_modules

@@ -1517,6 +1517,8 @@ def cmd_speech_model(args) -> int:
         return 1
     import signal
 
+import utils.transport
+import utils.session
     signal.signal(signal.SIGTERM, lambda *_: sys.exit(143))
     print("progress 0", flush=True)
     try:
